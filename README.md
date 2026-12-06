@@ -85,7 +85,6 @@ Kullanılan araçlar ve kaynaklar
 Google Colab, Ultralytics YOLOv8, Gradio
 Veri seti: [VERİ SETİNİN ADI, YAZARI], Roboflow Universe, [BAĞLANTI]. Lisans: [LİSANS]
 Web uygulaması: HTML, CSS, JavaScript
-Kod geliştirme sürecinde yapay zekâ asistanı Claude'dan (Anthropic) destek alınmıştır. Kodlar yazar tarafından çalıştırılmış, test edilmiş ve sonuçları yorumlanmıştır.
 
 Kaynaklar
 
